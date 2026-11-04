@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Comandă - FigurineHub</title>
+    <title>FigurineHub</title>
     <link rel="stylesheet" href="/static/style.css">
 </head>
 
@@ -19,12 +19,48 @@
 
     <main>
         <section>
-            <h2>Contact pentru comenzi</h2>
+            <h2>Figurine MICI – 10 RON/bucată</h2>
 
-            <p>Pentru comenzi sau informații, mă poți contacta la:</p>
+            <div class="gallery">
+                {% for name, category, image in products %}
+                    {% if category == 'A' %}
+                    <div class="product">
+                        <img src="/static/images/{{ image }}" alt="{{ name }}">
+                        <h3>{{ name }}</h3>
+                    </div>
+                    {% endif %}
+                {% endfor %}
+            </div>
+        </section>
 
-            <p><strong>Email:</strong> email@example.com</p>
-            <p><strong>Telefon:</strong> 07XXXXXXXX</p>
+        <section>
+            <h2>Figurine MEDII – 15 RON/bucată</h2>
+
+            <div class="gallery">
+                {% for name, category, image in products %}
+                    {% if category == 'B' %}
+                    <div class="product">
+                        <img src="/static/images/{{ image }}" alt="{{ name }}">
+                        <h3>{{ name }}</h3>
+                    </div>
+                    {% endif %}
+                {% endfor %}
+            </div>
+        </section>
+
+        <section>
+            <h2>Figurine MARI – 20 RON/bucată</h2>
+
+            <div class="gallery">
+                {% for name, category, image in products %}
+                    {% if category == 'C' %}
+                    <div class="product">
+                        <img src="/static/images/{{ image }}" alt="{{ name }}">
+                        <h3>{{ name }}</h3>
+                    </div>
+                    {% endif %}
+                {% endfor %}
+            </div>
         </section>
     </main>
 </body>
