@@ -3,64 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FigurineHub</title>
+    <title>Comandă - FigurineHub</title>
     <link rel="stylesheet" href="/static/style.css">
 </head>
-
 <body>
     <header>
         <h1>3D Figurines Gallery</h1>
-
         <nav>
-            <a href="index.html">Acasă</a>
-            <a href="comanda.html">Comandă</a>
+            <a href="/index.html">Acasă</a>
+            <a href="/comanda.html">Comandă</a>
         </nav>
     </header>
 
     <main>
         <section>
-            <h2>Figurine MICI – 10 RON/bucată</h2>
-
-            <div class="gallery">
-                {% for name, category, image in products %}
-                    {% if category == 'A' %}
-                    <div class="product">
-                        <img src="/static/images/{{ image }}" alt="{{ name }}">
-                        <h3>{{ name }}</h3>
-                    </div>
-                    {% endif %}
-                {% endfor %}
-            </div>
-        </section>
-
-        <section>
-            <h2>Figurine MEDII – 15 RON/bucată</h2>
-
-            <div class="gallery">
-                {% for name, category, image in products %}
-                    {% if category == 'B' %}
-                    <div class="product">
-                        <img src="/static/images/{{ image }}" alt="{{ name }}">
-                        <h3>{{ name }}</h3>
-                    </div>
-                    {% endif %}
-                {% endfor %}
-            </div>
-        </section>
-
-        <section>
-            <h2>Figurine MARI – 20 RON/bucată</h2>
-
-            <div class="gallery">
-                {% for name, category, image in products %}
-                    {% if category == 'C' %}
-                    <div class="product">
-                        <img src="/static/images/{{ image }}" alt="{{ name }}">
-                        <h3>{{ name }}</h3>
-                    </div>
-                    {% endif %}
-                {% endfor %}
-            </div>
+            <h2>Contact pentru comenzi</h2>
+            <p>Pentru comenzi sau informații, mă poți contacta la:</p>
+            <p><strong>Email:</strong> paularis932@yahoo.com</p>
+            <p><strong>Telefon:</strong> 0749431682</p>
         </section>
     </main>
 </body>
